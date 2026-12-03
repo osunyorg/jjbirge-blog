@@ -3936,6 +3936,7 @@ RedirectMatch permanent "^/actualites/2025\-04\-09\-la\-9me\-du\-chat\-rptition\
 RedirectMatch permanent "^/actualites/2024\-10\-04\-notre\-jungle(/?)$" "/articles/2024-10-04-notre-jungle/"
 RedirectMatch permanent "^/actualites/2015\-03\-25\-le\-white\-desert\-orchestra\-de\-ve\-risser(/?)$" "/articles/2015-03-25-le-white-desert-orchestra-de-ve-risser/"
 RedirectMatch permanent "^/actualites/2006\-11\-21\-les\-films\-dhenri\-cartier\-bresson(/?)$" "/articles/2006-11-21-les-films-dhenri-cartier-bresson/"
+RedirectMatch permanent "^/articles/2026\-12\-03\-joies\-multiples\-chez\-baptiste\-boiron(/?)$" "/articles/2026-12-04-joies-multiples-chez-baptiste-boiron/"
 RedirectMatch permanent "^/actualites/2011\-02\-22\-retour\-sur\-les\-khmers\-rouges\-14(/?)$" "/articles/2011-02-22-retour-sur-les-khmers-rouges-14/"
 RedirectMatch permanent "^/actualites/2022\-10\-14\-chou\-cest\-birg\-agnel\-fenech(/?)$" "/articles/2022-10-14-chou-cest-birg-agnel-fenech/"
 RedirectMatch permanent "^/actualites/2010\-06\-08\-cin\-romand\-sur\-universcin(/?)$" "/articles/2010-06-08-cin-romand-sur-universcin/"
